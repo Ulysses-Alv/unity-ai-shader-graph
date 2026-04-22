@@ -1,0 +1,16 @@
+{
+    "name": "com.vlys.aishadergraph.Installer",
+    "rootNamespace": "com.vlys.aishadergraph.Installer",
+    "references": [],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
