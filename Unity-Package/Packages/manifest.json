@@ -1,6 +1,11 @@
 {
   "dependencies": {
-    "com.unity.test-framework": "1.1.33",
+    "com.ivanmurzak.unity.mcp": "0.66.0",
+    "com.unity.multiplayer.center": "1.0.1",
+    "com.unity.shadergraph": "600.0.0",
+    "com.unity.test-framework": "1.6.0",
+    "com.unity.modules.accessibility": "1.0.0",
+    "com.unity.modules.adaptiveperformance": "1.0.0",
     "com.unity.modules.assetbundle": "1.0.0",
     "com.unity.modules.imageconversion": "1.0.0",
     "com.unity.modules.imgui": "1.0.0",
@@ -13,7 +18,7 @@
     "com.unity.modules.unitywebrequestaudio": "1.0.0",
     "com.unity.modules.unitywebrequesttexture": "1.0.0",
     "com.unity.modules.unitywebrequestwww": "1.0.0",
-    "com.ivanmurzak.unity.mcp": "0.66.0"
+    "com.unity.modules.vectorgraphics": "1.0.0"
   },
   "scopedRegistries": [
     {
@@ -29,5 +34,7 @@
       ]
     }
   ],
-  "testables": ["com.ivanmurzak.unity.mcp"]
+  "testables": [
+    "com.ivanmurzak.unity.mcp"
+  ]
 }
