@@ -1,19 +1,23 @@
 {
-    "name": "YOUR_PACKAGE_ID_LOWERCASE",
-    "displayName": "YOUR_PACKAGE_NAME",
+    "name": "com.vlys.aishadergraph",
+    "displayName": "Unity AI ShaderGraph",
     "author": {
-        "name": "Your_Name",
-        "url": "https://github.com/Your_Name"
+        "name": "Ulysses Alvarez",
+        "url": "https://github.com/Ulysses-Alv"
     },
     "keywords": [
-        "keyword1",
-        "keyword2"
+        "ai",
+        "mcp",
+        "shader-graph",
+        "unity",
+        "generative-ai"
     ],
     "version": "1.0.0",
-    "unity": "2022.3",
-    "description": "Some description",
+    "unity": "6000.3",
+    "description": "MCP tools for AI-driven Shader Graph generation and manipulation in Unity",
     "dependencies": {
-        "com.ivanmurzak.unity.mcp": "0.66.0"
+        "com.ivanmurzak.unity.mcp": "0.66.0",
+        "com.unity.shadergraph": "600.0.0"
     },
     "scopedRegistries": [
         {

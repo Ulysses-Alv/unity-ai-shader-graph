@@ -15,7 +15,7 @@ using UnityEditor;
 using UnityEngine;
 using UnityEngine.TestTools;
 
-namespace YOUR_PACKAGE_ID.Editor.Tests
+namespace com.vlys.aishadergraph.Editor.Tests
 {
     public partial class DemoTest
     {
